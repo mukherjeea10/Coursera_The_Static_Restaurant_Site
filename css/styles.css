@@ -1,0 +1,90 @@
+/* Base Styles */
+body {
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+/** HEADER / NAVBAR **/
+.navbar {
+    background-color: #808080; /* Gray background */
+    border-radius: 0;
+    border: 0;
+}
+
+.navbar-brand {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #000000; /* Black text */
+    padding-top: 20px;
+    line-height: 1;
+}
+
+.navbar-brand:hover,
+.navbar-brand:focus {
+    color: #000000;
+}
+
+/* Style for the hamburger icon */
+.navbar-toggle {
+    border: 2px solid black;
+    margin-top: 12px;
+}
+
+.navbar-toggle .icon-bar {
+    background-color: #000000;
+}
+
+.navbar-toggle:hover,
+.navbar-toggle:focus {
+    background-color: #cccccc;
+}
+
+
+/** MOBILE-ONLY MENU **/
+#collapsable-nav {
+    border: 0;
+}
+
+#nav-list {
+    margin-top: 0;
+    margin-bottom: 0;
+    background-color: #f0f0f0; /* Light gray background for the menu container */
+}
+
+#nav-list li {
+    text-align: center;
+    border-bottom: 1px solid #808080; /* Gray separator line */
+}
+
+#nav-list li:last-child {
+    border-bottom: none; /* No border for the last item */
+}
+
+#nav-list li a {
+    color: #000000; /* Black text for menu items */
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+#nav-list li a:hover,
+#nav-list li a:focus {
+    background-color: #e7e7e7; /* Slightly darker gray on hover/focus */
+}
+
+
+/** MAIN CONTENT **/
+h1 {
+    margin-top: 25px;
+    margin-bottom: 30px;
+    font-size: 2em;
+    font-weight: bold;
+}
+
+#main-section {
+    background-color: #cccccc; /* Gray content background */
+    border: 1px solid black;
+    padding: 20px;
+    height: 1000px; /* As per instructions to make it very tall */
+    margin-bottom: 20px;
+    overflow: hidden; /* To contain the paragraph margins */
+}
